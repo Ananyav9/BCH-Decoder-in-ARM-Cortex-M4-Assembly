@@ -14,7 +14,7 @@ A configurable binary **BCH (Bose–Chaudhuri–Hocquenghem) Encoder and Decoder
 * `chien.s` — Chien Search root finder to locate flipped bit indices (`chien_search`).
 * `print.c` — Serial I/O routines mapped to the Cortex-M4 ITM Debug (Printf) Viewer.
 * `testbench.c` — Automated test harness containing 9 test vectors covering 0 to 4 injected errors across both BCH modes.
-* `BCH_new.c` — Standalone reference C model (exclude from the Keil target build).
+* `BCH_code.c` — Standalone reference C model (exclude from the Keil target build).
 
 ## How to Build & Run (Keil μVision)
 1. Create a Keil μVision project targeting an **ARM Cortex-M4** device and add all `.s` files, `print.c`, and `testbench.c` (exclude `BCH_new.c`).
