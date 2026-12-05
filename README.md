@@ -17,7 +17,7 @@ A configurable binary **BCH (Bose–Chaudhuri–Hocquenghem) Encoder and Decoder
 * `BCH_code.c` — Standalone reference C model (exclude from the Keil target build).
 
 ## How to Build & Run (Keil μVision)
-1. Create a Keil μVision project targeting an **ARM Cortex-M4** device and add all `.s` files, `print.c`, and `testbench.c` (exclude `BCH_new.c`).
+1. Create a Keil μVision project targeting an **ARM Cortex-M4** device and add all `.s` files, `print.c`, and `testbench.c` (exclude `BCH_code.c`).
 2. Under **Options for Target → C/C++ → Preprocessor Symbols**, add `AUTOMATED_TB`.
 3. Ensure the startup/entry routine calls `run_all_bch_tests()`.
 4. Build the target (`F7`) and start the **Simulator** (`Ctrl+F5`).
